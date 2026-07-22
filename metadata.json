@@ -1,0 +1,6 @@
+{
+  "name": "润嗓管家",
+  "description": "针对扁桃体炎患者的纯端侧日常用药疗程管理、症状影像日记与就诊PDF报告导出管家",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
